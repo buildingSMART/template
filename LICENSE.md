@@ -1,14 +1,3 @@
-
-# License
-
-What you are allowed to do with the content of the repository depends on the type of content.
-
-| Content Type | License | Path |
-|---|---|---|
-| Standard: schemas, specification, documentation | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) | standard/* <br>schema/* <br>documentation/* <br>docs/* <br>dist/* |
-| Auxiliary files: examples, tests | [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) | examples/* <br>tests/* |
-| Software: tooling, scripts, benchmarks | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | code/* <br>scripts/* <br>tools/* |
-
 # Copyright Notice
 
 Copyright © 1996-2026 buildingSMART International Limited. All rights reserved.
@@ -26,3 +15,13 @@ Parts of the IFC documentation contain material based on other international sta
 
 ## Correspondence Notice
 Inquiries should be addressed to buildingSMART International at [contact@buildingsmart.org](mailto:contact@buildingsmart.org).
+
+# License
+
+What you are allowed to do with the content of the repository depends on the type of content, directory and license it is covered by, according to the table below. You may not use this file except in compliance with the License. You may obtain a copy of each license at [/LICENSES](./LICENSES).
+
+| Content Type | License | Path |
+|---|---|---|
+| Standard: schemas, specification, documentation | [CC-BY-ND-4.0](https://creativecommons.org/licenses/by-nd/4.0/) | standard/* <br>schema/* <br>documentation/* <br>docs/* <br>dist/* |
+| Auxiliary files: examples, tests | [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) | examples/* <br>tests/* |
+| Software: tooling, scripts, benchmarks | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | code/* <br>scripts/* <br>tools/* |
