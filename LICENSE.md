@@ -18,38 +18,10 @@ Inquiries should be addressed to buildingSMART International at [contact@buildin
 
 # License
 
-What you are allowed to do with the content of the repository depends on the type of content.
+What you are allowed to do with the content of the repository depends on the type of content, directory and license it is covered by, according to the table below. You may not use this file except in compliance with the License. You may obtain a copy of each license at [/LICENSES](./LICENSES).
 
-| Content Type | License |
-|---|---|
-| Final Publications | CC BY-ND 4.0 |
-| Draft specification, documentation, schema | Covered by the CLA |
-| Software, tooling | Apache License 2.0 |
-| Test files, examples, and test suites | CC BY 4.0 (not ND) |
-
-
-## Final Publications License - the CC BY-ND 4.0
-
-<img width="150" alt="CC BY-ND" src=".github/assets/CC_BY-ND.svg">
-
-Formal releases (static and immutable) are published under the `Creative Commons Attribution-NoDerivatives 4.0 International` license (CC BY-ND 4.0). View the full license text at: [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.en).
-
-You are **free to share** — copy and redistribute the material in any medium or format for any purpose, even commercially, under the following terms:
-- **You must give appropriate credit** and provide a link to the license. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-- If you remix, transform, or build upon the material, **you may not distribute the modified material**.
-
-[Creative Commons - Frequently Asked Questions](https://creativecommons.org/faq/)
-
-## Software - the Apache License 2.0
-
-> [!WARNING]
-> NOT IN FORCE
-
-The software and tooling are under the **Apache 2.0**, and license unless a particular example is itself normative or intended to remain under central control. 
-
-[Apache License, Version 2.0 | Apache Software Foundation](https://www.apache.org/licenses/LICENSE-2.0)
-
-## Test files, examples, and test suites - CC BY 4.0 (not ND)
-
-> [!WARNING]
-> NOT IN FORCE
+| Content Type | License | Path |
+|---|---|---|
+| Standard: schemas, specification, documentation | [CC-BY-ND-4.0](https://creativecommons.org/licenses/by-nd/4.0/) | standard/* <br>schema/* <br>documentation/* <br>docs/* <br>dist/* |
+| Auxiliary files: examples, tests | [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) | examples/* <br>tests/* |
+| Software: tooling, scripts, benchmarks | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | code/* <br>scripts/* <br>tools/* |
