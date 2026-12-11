@@ -50,6 +50,6 @@ The official builds, containing compiled and deliverable files, are automaticall
   
 ## Copyright & License
 
-© buildingSMART International Ltd. All rights reserved. 
+© buildingSMART International Ltd.
 
-Different licenses apply to parts of the repository. Read the [License](./LICENSE.md) for more details. Formal releases are licensed under [Creative Commons Attribution-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nd/4.0/deed.en) (CC BY-ND 4.0).
+Different licenses apply to parts of the repository. Read the [License](./LICENSE.md) for more details. Standard releases are licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.en).
