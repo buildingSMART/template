@@ -24,4 +24,4 @@ What you are allowed to do with the content of the repository depends on the typ
 |---|---|---|
 | Standard: schemas, specification, documentation | [CC-BY-ND-4.0](https://creativecommons.org/licenses/by-nd/4.0/) | standard/* <br>schema/* <br>documentation/* <br>docs/* <br>dist/* |
 | Auxiliary files: examples, tests | [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/) | examples/* <br>tests/* |
-| Software: tooling, scripts, benchmarks | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | code/* <br>scripts/* <br>tools/* |
+| Software: tooling, scripts, metadata, benchmarks | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | code/* <br>scripts/* <br>tools/* <br>.github/* |
